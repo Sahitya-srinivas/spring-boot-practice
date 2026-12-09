@@ -12,19 +12,6 @@
 	<artifactId>spring-boot-practice</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>spring-boot-practice</name>
-	<url/>
-	<licenses>
-		<license/>
-	</licenses>
-	<developers>
-		<developer/>
-	</developers>
-	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
-	</scm>
 	<properties>
 		<java.version>21</java.version>
 	</properties>
@@ -50,5 +37,5 @@
 		</plugins>
 	</build>
 
-	<description>Practice the Spring modules</description>
+	<description>Practice the Spring Boot</description>
 </project>
